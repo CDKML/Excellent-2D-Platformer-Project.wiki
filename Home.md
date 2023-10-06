@@ -1,4 +1,5 @@
-Welcome to the Excellent-2D-Platformer-Project wiki!
+# Welcome to the Excellent-2D-Platformer-Project wiki!
+![image](https://github.com/CDKML/Excellent-2D-Platformer-Project/assets/27221585/e1fa9fe5-0610-427d-bd25-a174a38fd0bb)
 
 # Excellent-2D-Platformer-Project
 This project's objective is to implement the basic mechanics that any good 2D platformer should have, such as:
